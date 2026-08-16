@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I am currently learning more programming concepts, and implementing the one's I know, to solve problems AND create simple projects.
 <!--
 **kartikTHEprogrammer/kartikTHEprogrammer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
